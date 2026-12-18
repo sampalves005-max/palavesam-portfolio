@@ -294,9 +294,7 @@
         width: 100%;
         min-height: auto;
         height: auto;
-
         display: block;
-
         padding: 145px 5% 100px;
         overflow: hidden;
     }
@@ -304,29 +302,25 @@
     .hero-container {
         width: 100%;
         max-width: 760px;
-        margin: 0 auto;
-
+        margin-inline: auto;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-
         gap: 35px;
     }
 
-    /* CENTER TEXT CONTENT */
+    /* TEXT CONTENT */
 
     .hero-content {
         width: 100%;
         max-width: 700px;
-
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
-
         text-align: center;
-        margin: 0 auto;
+        margin-inline: auto;
     }
 
     .hero-label {
@@ -342,7 +336,6 @@
     .hero-heading h1 {
         align-items: center;
         text-align: center;
-
         font-size: clamp(65px, 9vw, 95px);
         letter-spacing: -4px;
         line-height: 1;
@@ -351,10 +344,8 @@
     .hero-description {
         width: 100%;
         max-width: 600px;
-
         margin: 25px auto 30px;
         text-align: center;
-
         font-size: 17px;
     }
 
@@ -370,14 +361,14 @@
         width: 100%;
     }
 
-    /* PORTRAIT BELOW CONTENT */
+    /* PORTRAIT */
 
     .hero-visual {
         position: relative;
-
         width: 100%;
         max-width: 560px;
         min-height: 480px;
+        height: 480px;
 
         display: flex;
         justify-content: center;
@@ -386,23 +377,35 @@
         left: auto;
         right: auto;
         bottom: auto;
-
         margin: 0 auto;
+        transform: none;
     }
 
     .portrait-wrapper {
+        position: relative;
         width: 100%;
         max-width: 450px;
         height: 480px;
+        margin-inline: auto;
 
-        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+    }
+
+    .hero-portrait {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center bottom;
+        margin-inline: auto;
     }
 
     .portrait-caption {
         right: 10px;
         bottom: 12%;
     }
-
 }
 
 
@@ -413,17 +416,25 @@
 @media (max-width: 576px) {
 
     .hero-section {
+        width: 100%;
         padding: 125px 20px 90px;
+        overflow: hidden;
     }
 
     .hero-container {
+        width: 100%;
         max-width: 100%;
+        margin-inline: auto;
         gap: 25px;
+        align-items: center;
     }
 
     .hero-content {
         width: 100%;
         max-width: 100%;
+        margin-inline: auto;
+        align-items: center;
+        text-align: center;
     }
 
     .hero-label {
@@ -431,6 +442,13 @@
         letter-spacing: 1.5px;
         padding: 9px 14px;
         margin-bottom: 22px;
+        justify-content: center;
+    }
+
+    .hero-heading,
+    .hero-heading h1 {
+        width: 100%;
+        text-align: center;
     }
 
     .hero-heading h1 {
@@ -440,16 +458,20 @@
     }
 
     .hero-description {
+        width: 100%;
         max-width: 100%;
         font-size: 14px;
         line-height: 1.7;
         padding: 0 5px;
         margin: 20px auto 25px;
+        text-align: center;
     }
 
     .hero-actions {
+        width: 100%;
         gap: 12px;
         justify-content: center;
+        flex-wrap: wrap;
     }
 
     .hero-btn {
@@ -459,9 +481,13 @@
     }
 
     .hero-speciality {
+        width: 100%;
         gap: 8px;
         font-size: 11px;
         line-height: 1.7;
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
     }
 
     .hero-speciality p {
@@ -469,28 +495,55 @@
         text-align: center;
     }
 
-    /* PORTRAIT */
+    /* CENTER PORTRAIT */
 
     .hero-visual {
+        position: relative;
+
         width: 100%;
         max-width: 420px;
-        min-height: 390px;
         height: 390px;
+        min-height: 390px;
+
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
 
         margin: 0 auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        transform: none;
     }
 
     .portrait-wrapper {
+        position: relative;
+
         width: 100%;
         max-width: 350px;
         height: 390px;
+
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+
+        margin: 0 auto;
+        left: auto;
+        right: auto;
+        transform: none;
     }
 
     .hero-portrait {
+        display: block;
+
         width: 100%;
         height: 100%;
+
         object-fit: contain;
         object-position: center bottom;
+
+        margin: 0 auto;
+        transform: none;
     }
 
     .portrait-caption {
@@ -524,6 +577,11 @@
 
 @media (max-width: 380px) {
 
+    .hero-section {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
     .hero-heading h1 {
         font-size: 49px;
         letter-spacing: -2.5px;
@@ -539,12 +597,25 @@
     }
 
     .hero-visual {
+        width: 100%;
+        max-width: 100%;
         height: 340px;
         min-height: 340px;
     }
 
     .portrait-wrapper {
+        width: 100%;
+        max-width: 320px;
         height: 340px;
+    }
+
+    .hero-portrait {
+        object-position: center bottom;
+    }
+
+    .portrait-caption {
+        right: 0;
+        bottom: 8%;
     }
 }
 
